@@ -1,0 +1,99 @@
+/* Universal Selector */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Element Selector */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+}
+
+/* Class Selector */
+.nav {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  background-color: #ff6347;
+  padding: 10px;
+}
+
+/* Descendant Selector */
+.nav li a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+/* Group Selector */
+h2,
+h3 {
+  text-align: center;
+  margin: 15px 0;
+}
+
+/* ID Selector */
+#hero {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Pseudo-class Selector */
+a:hover {
+  color: yellow;
+}
+
+/* Attribute Selector */
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+/* Pseudo-element Selector */
+h1::first-letter {
+  font-size: 40px;
+  color: #ff4500;
+}
+
+/* Class Selector for highlighting */
+.highlight {
+  color: #ff4500;
+  font-weight: bold;
+}
+
+/* Recipe Cards */
+.recipe-gallery {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  background-color: #ff6347;
+  color: white;
+  padding: 10px 0;
+  margin-top: 20px;
+}
